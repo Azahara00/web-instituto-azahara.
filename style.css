@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#12304a;--blue:#176b87;--mint:#dff3ef;--cream:#f7f8f5;--ink:#24313a}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+.hero{min-height:330px;display:flex;align-items:center;padding:55px max(7%,calc((100% - 1100px)/2));background:linear-gradient(120deg,#102f49,#16758a);color:white}
+.hero-content{max-width:760px}.eyebrow{font-size:.78rem;letter-spacing:2px;font-weight:bold;color:#a9e3dc}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;margin:12px 0}
+.hero p,.page-header p{font-size:1.15rem;color:#e3f2f1}
+.page-header{padding:55px 7%;text-align:center;background:linear-gradient(120deg,#12304a,#176b87);color:white}
+.menu{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;background:white;padding:13px 10px;box-shadow:0 3px 12px #142b3b12;position:sticky;top:0;z-index:5}
+.menu a{color:var(--navy);text-decoration:none;padding:9px 17px;border-radius:22px;font-weight:bold;font-size:.95rem}
+.menu a:hover,.menu a.active{background:var(--mint);color:#07556b}
+main{max-width:1100px;margin:0 auto;padding:55px 24px}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:var(--navy);margin-bottom:17px}
+h3{color:var(--navy);margin:14px 0 5px}
+p{margin-bottom:15px}
+.intro,.text-image{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.intro{padding-bottom:50px}
+.feature-img,.text-image img{width:100%;border-radius:20px;box-shadow:0 12px 30px #17354a20}
+.button{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:12px 20px;border-radius:25px;font-weight:bold;margin-top:8px}
+.button:hover{background:var(--navy)}
+.highlight{background:var(--mint);padding:30px;border-radius:18px;margin:25px 0 45px}
+.gallery{padding-top:10px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.card{background:white;border-radius:17px;padding:17px;box-shadow:0 7px 24px #17354a12}
+.card img{width:100%;border-radius:12px;display:block}
+.content .lead{font-size:1.15rem;max-width:780px}
+.note{margin-top:28px;padding:15px;border-left:4px solid #e0a33a;background:#fff5df;border-radius:6px;font-size:.92rem}
+footer{text-align:center;background:var(--navy);color:white;padding:23px 15px;margin-top:25px;font-size:.95rem}
+@media(max-width:700px){.hero{min-height:260px;padding:40px 24px}.menu{position:static;gap:3px}.menu a{padding:8px 11px;font-size:.88rem}.intro,.text-image{grid-template-columns:1fr;gap:22px}.cards{grid-template-columns:1fr}.intro{padding-bottom:30px}main{padding:35px 18px}.page-header{padding:42px 18px}}
